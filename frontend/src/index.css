@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Design Tokens ─────────────────────────────────────────────────────────
+   HSL triples only (Tailwind uses hsl(var(--x) / <alpha-value>) internally).
+   Light = clean off-white dashboard; Dark = deep navy blue (Hotash-style).
+────────────────────────────────────────────────────────────────────────────*/
+
+:root {
+  /* backgrounds */
+  --app:      214 32% 96%;      /* page bg  #f1f5f9 */
+  --surface:  0   0%  100%;     /* card/panel bg */
+  --surface2: 210 40% 97%;      /* subtle inner bg */
+  /* strokes */
+  --border:   214 20% 88%;      /* #dde4ed */
+  /* text */
+  --fg:       215 47% 12%;      /* #0f1c2e */
+  --muted:    215 16% 47%;      /* #6b7a96 */
+  /* brand */
+  --primary:      221 83% 53%;  /* #2563eb */
+  --primaryFg:    0   0%  100%;
+  --primaryHover: 221 83% 47%;
+  /* sidebar */
+  --sidebar:      0   0%  100%;
+  --sidebarBorder:214 20% 91%;
+  --sidebarFg:    215 47% 12%;
+  --sidebarMuted: 215 16% 47%;
+  /* misc */
+  --ring:     221 83% 53%;
+  --shadow:   214 20% 80%;
+}
+
+.dark {
+  /* backgrounds — deep navy like Hotash dark */
+  --app:      222 47%  9%;   /* #0d1527 */
+  --surface:  220 40% 14%;   /* #161f35 */
+  --surface2: 219 38% 18%;   /* #1e2a42 */
+  /* strokes */
+  --border:   216 28% 23%;   /* #263046 */
+  /* text */
+  --fg:       210 40% 95%;   /* #eff4fb */
+  --muted:    215 22% 62%;   /* #8897ba */
+  /* brand */
+  --primary:      217 91% 62%;  /* #4f8ef7 */
+  --primaryFg:    222 47%  9%;
+  --primaryHover: 217 91% 56%;
+  /* sidebar — slightly different shade from page */
+  --sidebar:      222 50%  8%;  /* #0a1220 */
+  --sidebarBorder:216 28% 19%;
+  --sidebarFg:    210 40% 92%;
+  --sidebarMuted: 215 22% 58%;
+  /* misc */
+  --ring:     217 91% 62%;
+  --shadow:   222 50%  5%;
+}
+
+/* ─── Base ──────────────────────────────────────────────────────────────────*/
+@layer base {
+  html, body {
+    background-color: hsl(var(--app));
+    color: hsl(var(--fg));
+    font-feature-settings: "cv02","cv03","cv04","cv11";
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--primary));
+    outline-offset: 2px;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 99px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted));
+  }
+
+  select, input, textarea {
+    background-color: hsl(var(--surface));
+    color: hsl(var(--fg));
+  }
+
+  select {
+    position: relative;
+    z-index: 9999;
+    pointer-events: auto;
+  }
+
+  select option {
+    background-color: hsl(var(--surface));
+    color: hsl(var(--fg));
+    padding: 8px 4px;
+  }
+
+  select option:checked {
+    background: hsl(var(--primary)) linear-gradient(#06b6d4, #06b6d4);
+    background-color: hsl(var(--primary));
+    color: hsl(var(--primaryFg));
+  }
+}
+
+/* ─── Component helpers ─────────────────────────────────────────────────────*/
+@layer components {
+
+  /* Auth page: subtle gradient orb background */
+  .auth-pattern {
+    background-color: hsl(var(--app));
+    background-image:
+      radial-gradient(ellipse 80% 60% at 15% 15%, hsl(var(--primary) / 0.13), transparent 60%),
+      radial-gradient(ellipse 60% 50% at 88% 15%, hsl(221 83% 70% / 0.09), transparent 55%),
+      radial-gradient(ellipse 70% 50% at 55% 90%, hsl(var(--border) / 0.5), transparent 55%);
+    background-attachment: fixed;
+  }
+
+  /* Triangle / wave overlay for toned KPI cards */
+  .kpi-overlay {
+    position: relative;
+    overflow: hidden;
+  }
+  .kpi-overlay::after {
+    content: '';
+    position: absolute;
+    bottom: -14px;
+    right: -14px;
+    width: 90px;
+    height: 90px;
+    border-radius: 9999px;
+    background: rgba(255,255,255,0.12);
+    pointer-events: none;
+  }
+  .kpi-overlay::before {
+    content: '';
+    position: absolute;
+    bottom: -28px;
+    right: -28px;
+    width: 130px;
+    height: 130px;
+    border-radius: 9999px;
+    background: rgba(255,255,255,0.07);
+    pointer-events: none;
+  }
+
+  /* Input / select field base */
+  .field {
+    @apply w-full rounded-xl border px-3 py-2 text-sm focus:outline-none focus:ring-2 transition;
+    background-color: hsl(var(--surface));
+    color: hsl(var(--fg));
+    border-color: hsl(var(--border));
+    --tw-ring-color: hsl(var(--ring) / 0.5);
+  }
+  .field::placeholder {
+    color: hsl(var(--muted));
+  }
+
+  /* Stat badge pill inside toned cards */
+  .trend-badge {
+    @apply inline-flex items-center gap-1 rounded-full bg-white/20 px-2 py-0.5 text-xs font-medium text-white;
+  }
+}
+
+html, body, #root { height: 100%; }

@@ -1,0 +1,59 @@
+class,day,period,subject_name_to_be_displayed,actual_subjects,location
+MC1,Monday,1,Mandatory Course-I,MANAGEMENT ELECTIVE,A205
+MC1,Monday,2,Core Database,DBMS,A206
+MC1,Monday,3,Programming-I,JAVA,A207
+MC1,Monday,4,Break,,
+MC1,Monday,5,Humanities Electives,GENDER STUDIES / INDUSTRIAL PSYCHOLOGY / ELEMENTS OF LITERATURE,A203 / A204 / A205
+MC1,Monday,6,Media & Cognition,MULTIMEDIA AND ANIMATION / COGNITIVE SCIENCE,A303 / A305
+MC1,Monday,7,Algorithms,DSA,A210
+MC1,Monday,8,Discrete Systems,DISCRETE MATH,A211
+MC1,Tuesday,1,Mandatory Course-I,MANAGEMENT ELECTIVE,A205
+MC1,Tuesday,2,Core Database,DBMS,A206
+MC1,Tuesday,3,Web Development,JAVA / WEB DEVELOPMENT,A207 / A208
+MC1,Tuesday,4,Break,,
+MC1,Tuesday,5,Humanities Electives,GENDER STUDIES / INDUSTRIAL PSYCHOLOGY / ELEMENTS OF LITERATURE,A203 / A204 / A205
+MC1,Tuesday,6,Scripting Languages,PYTHON,A209
+MC1,Tuesday,7,Algorithms,DSA,A210
+MC1,Tuesday,8,Discrete Systems,DISCRETE MATH,A211
+MC1,Wednesday,1,Mandatory Course-I,MANAGEMENT ELECTIVE,A205
+MC1,Wednesday,2,Core Database,DBMS,A206
+MC1,Wednesday,3,Programming-I,JAVA,A207
+MC1,Wednesday,4,Break,,
+MC1,Wednesday,5,Humanities Electives,GENDER STUDIES / INDUSTRIAL PSYCHOLOGY / ELEMENTS OF LITERATURE,A203 / A204 / A205
+MC1,Wednesday,6,Media & Cognition,MULTIMEDIA AND ANIMATION / COGNITIVE SCIENCE,A303 / A305
+MC1,Wednesday,7,Algorithms,DSA,A210
+MC1,Wednesday,8,Discrete Systems,DISCRETE MATH,A211
+MC1,Thursday,1,Mandatory Course-I,MANAGEMENT ELECTIVE,A205
+MC1,Thursday,2,Database Design,DBMS / DATABASE DESIGN,A206 / A207
+MC1,Thursday,3,Programming-I,JAVA,A207
+MC1,Thursday,4,Break,,
+MC1,Thursday,5,Humanities Electives,GENDER STUDIES / INDUSTRIAL PSYCHOLOGY / ELEMENTS OF LITERATURE,A203 / A204 / A205
+MC1,Thursday,6,Media & Cognition,MULTIMEDIA AND ANIMATION / COGNITIVE SCIENCE,A303 / A305
+MC1,Thursday,7,Algorithms,DSA,A210
+MC1,Thursday,8,Final Project,PROJECT,A301
+MC1,Friday,1,Mandatory Course-I,MANAGEMENT ELECTIVE,A205
+MC1,Friday,2,Core Database,DBMS,A206
+MC1,Friday,3,Web Development,JAVA / WEB DEVELOPMENT,A207 / A208
+MC1,Friday,4,Break,,
+MC1,Friday,5,Humanities Electives,GENDER STUDIES / INDUSTRIAL PSYCHOLOGY / ELEMENTS OF LITERATURE,A203 / A204 / A205
+MC1,Friday,6,Media & Cognition,MULTIMEDIA AND ANIMATION / COGNITIVE SCIENCE,A303 / A305
+MC1,Friday,7,Algorithms,DSA,A210
+MC1,Friday,8,Final Project,PROJECT,A301
+CSE-A,Monday,1,Data Structures,DATA STRUCTURES,A101
+CSE-A,Monday,2,Operating Systems,OPERATING SYSTEMS,A102
+CSE-A,Monday,3,Networks & Design,COMPUTER NETWORKS / SYSTEM DESIGN,A103 / A104
+CSE-A,Monday,4,Break,,
+CSE-A,Monday,5,Database Systems,DATABASE SYSTEMS,A105
+CSE-A,Monday,6,Web Technologies,WEB TECHNOLOGIES,A106
+CSE-A,Monday,7,Artificial Intelligence,ARTIFICIAL INTELLIGENCE,A107
+CSE-A,Monday,8,Project Lab,PROJECT LAB,A108
+CSE-A,Tuesday,1,Data Structures,DATA STRUCTURES,A101
+CSE-A,Tuesday,2,Operating Systems,OPERATING SYSTEMS,A102
+CSE-A,Tuesday,3,Networks & Design,COMPUTER NETWORKS / SYSTEM DESIGN,A103 / A104
+CSE-A,Tuesday,4,Break,,
+CSE-A,Tuesday,5,Database Systems,DATABASE SYSTEMS,A105
+CSE-A,Tuesday,6,Web Technologies,WEB TECHNOLOGIES,A106
+CSE-A,Tuesday,7,Artificial Intelligence,ARTIFICIAL INTELLIGENCE,A107
+CSE-A,Tuesday,8,Project Lab,PROJECT LAB,A108
+
+
